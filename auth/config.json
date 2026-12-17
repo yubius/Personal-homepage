@@ -1,0 +1,10 @@
+{
+  "service": true,
+  "minVersionCode": {
+    "medphys": 8,
+    "defa": 7,
+    "chem": 4
+  },
+  "stopNote": "本软件暂时停止使用，请稍后再试。",
+  "forceNote": "当前版本过低，必须更新到最新版本才能继续使用。"
+}

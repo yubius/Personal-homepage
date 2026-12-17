@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "note": "修复答题卡、关于等弹层内滑动会误触发切题的问题",
-  "apkUrl": "https://i.yubs.top/defa/defa-v1.5.apk"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "note": "新增学号激活；支持后台停服与强制更新",
+  "apkUrl": "https://i.yubs.top/defa/defa-v1.6.apk"
 }

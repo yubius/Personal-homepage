@@ -1,6 +1,6 @@
 {
- "versionCode": 2,  
- "versionName": "1.1",  
- "note": "修正关于弹窗图标为化学标识",  
- "apkUrl": "https://i.yubs.top/chem/chem-v1.1.apk"
-}​
+  "versionCode": 4,
+  "versionName": "1.3",
+  "note": "界面与功能全面升级：学号激活、星标收藏、深色模式、震动、答案区滑动翻题；支持后台停服与强制更新",
+  "apkUrl": "https://i.yubs.top/chem/chem-v1.3.apk"
+}
