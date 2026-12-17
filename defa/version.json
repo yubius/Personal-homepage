@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "note": "修复关闭重开后星标丢失、星标高亮状态不显示的问题",
-  "apkUrl": "https://i.yubs.top/defa/defa-v1.4.apk"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "note": "修复答题卡、关于等弹层内滑动会误触发切题的问题",
+  "apkUrl": "https://i.yubs.top/defa/defa-v1.5.apk"
 }

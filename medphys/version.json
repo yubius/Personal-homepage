@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "note": "新增星标收藏、只看错题、深色模式、主题与震动设置；答案区可滑动翻题，未看完不误翻；计算题与问答题参考答案完整展示",
-  "apkUrl": "https://i.yubs.top/medphys/medphys-v1.5.apk"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "note": "修复答题卡、关于等弹层内滑动会误触发切题的问题",
+  "apkUrl": "https://i.yubs.top/medphys/medphys-v1.6.apk"
 }
