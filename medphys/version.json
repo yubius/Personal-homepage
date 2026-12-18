@@ -1,6 +1,6 @@
 {
   "versionCode": 11,
   "versionName": "2.0",
-  "note": "修复重大bug",
+  "note": "优化答案查看：做过的题返回后仍可查看解析，点任意选项或底部「答案」按钮可随时查看；新增答案关闭按钮。",
   "apkUrl": "https://i.yubs.top/medphys/medphys-v2.0.apk"
 }
