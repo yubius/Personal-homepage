@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "note": "新增「重来」与错题重做功能；修正单元标注为 Unit 1-4、Unit 6；优化答题体验。",
-  "apkUrl": "https://i.yubs.top/eng/eng-v1.1.apk"
+  "versionCode": 3,
+  "versionName": "1.2",
+  "note": "优化英文填空输入体验：默认英文输入提示，回车键可直接跳到下一个空，填写更顺手。",
+  "apkUrl": "https://i.yubs.top/eng/eng-v1.2.apk"
 }
