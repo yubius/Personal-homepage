@@ -1,9 +1,9 @@
 {
   "service": true,
   "minVersionCode": {
-    "medphys": 12,
-    "defa": 11,
-    "chem": 8,
+    "medphys": 11,
+    "defa": 9,
+    "chem": 7,
     "eng": 2
   },
   "stopNote": "本软件暂时停止使用，请稍后再试。",
